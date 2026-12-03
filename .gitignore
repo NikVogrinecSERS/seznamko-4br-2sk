@@ -1,0 +1,5 @@
+# Lokalna SQLite baza in njene začasne datoteke
+/database/*.sqlite
+/database/*.sqlite3
+/database/*.sqlite-wal
+/database/*.sqlite-shm
