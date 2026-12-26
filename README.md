@@ -6,7 +6,7 @@ Seznamko je spletna aplikacija za skupno organiziranje nakupovalnih seznamov in 
 
 Ljudje pri skupnih nakupih pogosto uporabljajo več različnih komunikacijskih kanalov ali papirnate zapiske. Seznamko združi skupine, sezname in elemente na enem mestu. Člani skupine lahko ustvarjajo sezname, dodajajo nove elemente, jih urejajo in označujejo kot opravljene.
 
-## Ciljna uporabnika
+## Ciljni uporabniki
 
 - družine
 - sostanovalci
